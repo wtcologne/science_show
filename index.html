@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LekkerWissen - Live Science Shows</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">
+        <i class="fas fa-moon" id="dark-mode-icon"></i>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <img src="LW_Laser_mit_Logo.jpg" alt="LekkerWissen Laser Show" class="main-image">
+                <div class="image-overlay"></div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">LekkerWissen</h1>
+                <p class="hero-subtitle">Science Shows, die knistern</p>
+                <p class="hero-description">
+                    ⚡ Keine PowerPoint-Folien, sondern Tempo, Humor und überraschende Experimente – 
+                    mitten im Publikum! Wir jonglieren mit Alltagsphänomenen und zünden Neugier. 
+                    <span class="highlight-text">Wissenschaft, die Spaß macht!</span>
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-hero" onclick="scrollToContact()">🚀 Show buchen</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Über uns</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Wir sind LekkerWissen: Eduard Flemmer und Simon Wessel-Therhorn. Unsere Mission: 
+                        Wissenschaft live fühlbar machen. Keine PowerPoint-Folien, sondern Tempo, Humor und 
+                        überraschende Experimente – mitten im Publikum. Wir jonglieren mit Alltagsphänomenen, 
+                        zünden Neugier, erklären komplexe Dinge klar und mit Augenzwinkern.
+                    </p>
+                    <div class="about-image">
+                        <img src="Spirale_mit_Logo.jpg" alt="LekkerWissen Spirale Experiment" class="about-main-image">
+                    </div>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature-icon">⚡</div>
+                            <h3>Luftwirbel & Lichttricks</h3>
+                            <p>Druck- und Energie-Experimente, die man nicht nur sieht, sondern spürt</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🎭</div>
+                            <h3>Interaktiv & Mitmachen</h3>
+                            <p>Das Publikum entscheidet, testet, rät mit und erlebt Aha-Momente</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🎪</div>
+                            <h3>Überall einsetzbar</h3>
+                            <p>Schulfest bis Stadtfest, Tag der offenen Tür, Theater, Firmen-Events (30–45 Min, deutsch/englisch)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Science Shows, die knallt! 💥</h2>
+            <p class="gallery-intro">Wissenschaft, die im Kopf bleibt – und Hände zum Klatschen bringt! 👏</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('halbkugeln tausziehen-resized.jpg', 'Druck-Experimente', 'Die Kraft des Vakuums spürbar machen')">
+                    <img src="halbkugeln tausziehen-resized.jpg" alt="Halbkugeln Experiment" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Druck-Experimente</h3>
+                        <p>Die Kraft des Vakuums spürbar machen</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('wasser kocht-resized.jpg', 'Energie-Phänomene', 'Alltagsphänomene zum Staunen bringen')">
+                    <img src="wasser kocht-resized.jpg" alt="Wasser kocht Experiment" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Energie-Phänomene</h3>
+                        <p>Alltagsphänomene zum Staunen bringen</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('WhatsApp Image 2024-09-14 at 16.43.31.jpeg', 'Live & Interaktiv', 'Mitten im Publikum, mitten im Geschehen')">
+                    <img src="WhatsApp Image 2024-09-14 at 16.43.31.jpeg" alt="Science Show" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Live & Interaktiv</h3>
+                        <p>Mitten im Publikum, mitten im Geschehen</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('WhatsApp Image 2024-09-14 at 16.43.32 (1).jpeg', 'Professionell & Sicher', 'Bühnenerfahrung trifft saubere Sicherheitsroutine')">
+                    <img src="WhatsApp Image 2024-09-14 at 16.43.32 (1).jpeg" alt="Experiment Setup" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Professionell & Sicher</h3>
+                        <p>Bühnenerfahrung trifft saubere Sicherheitsroutine</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('Spirale_mit_Logo.jpg', 'Spirale-Experimente', 'Faszinierende Wirbel und Strömungen')">
+                    <img src="Spirale_mit_Logo.jpg" alt="Spirale Experiment" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Spirale-Experimente</h3>
+                        <p>Faszinierende Wirbel und Strömungen</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('WhatsApp Image 2024-09-14 at 16.43.32.jpeg', 'Aha-Momente', 'Aus "Hä?" wird "Aha!" – garantiert')">
+                    <img src="WhatsApp Image 2024-09-14 at 16.43.32.jpeg" alt="Science Demonstration" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <h3>Aha-Momente</h3>
+                        <p>Aus "Hä?" wird "Aha!" – garantiert</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Was die Leute sagen 🗣️</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Das war die beste Science Show ever! Die Kids waren komplett begeistert!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Maria K.</span>
+                            <span class="author-role">Schulfest-Organisatorin</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Endlich mal Wissenschaft, die nicht langweilig ist. Alle haben mitgemacht!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Thomas L.</span>
+                            <span class="author-role">Stadtfest-Team</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Perfekt für unseren Tag der offenen Tür. Kompakt, spannend, professionell!"</p>
+                        <div class="testimonial-author">
+                            <span class="author-name">Dr. Sarah M.</span>
+                            <span class="author-role">Forschungsinstitut</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">Bereit für Aha-Momente?</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Show buchen & Kontakt</h3>
+                    <p>Sie lieben Aha-Momente? Perfekt! 🎉 Lassen Sie uns Ihre nächste Science Show planen – 
+                    schnell, witzig und interaktiv. 30–45 Minuten pure Begeisterung, Staunen und Verstehen!</p>
+                    <div class="show-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">⏱️</span>
+                            <span class="detail-text">30–45 Minuten kompakte Action</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🌍</span>
+                            <span class="detail-text">Deutsch oder Englisch</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🎪</span>
+                            <span class="detail-text">Schulfest, Stadtfest, Tag der offenen Tür, Theater, Firmen</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🚀</span>
+                            <span class="detail-text">Flexibel & spontan – passt überall rein!</span>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Eduard Flemmer</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Simon Wessel-Therhorn</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Ihr Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="E-Mail Adresse" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Art der Veranstaltung wählen</option>
+                                <option value="schulfest">Schulfest</option>
+                                <option value="stadtfest">Stadtfest</option>
+                                <option value="tag_offenen_tuer">Tag der offenen Tür</option>
+                                <option value="theater">Theater</option>
+                                <option value="firma">Firmen-Event</option>
+                                <option value="festival">Festival</option>
+                                <option value="sonstiges">Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Erzählen Sie uns von Ihrer Veranstaltung..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Aha-Momente buchen</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>LekkerWissen</h3>
+                    <p>Live Science Shows</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">Über uns</a>
+                    <a href="#shows">Shows</a>
+                    <a href="#contact">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LekkerWissen. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" src="" alt="" class="lightbox-image">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
